@@ -31,7 +31,7 @@ const product = PRODUCTS.find(p => p.id === 'trimagnesio-curcuma') || PRODUCTS[1
         <div class="relative w-full z-10 flex flex-col items-center lg:ml-auto space-y-8">
           <div class="relative w-full max-w-lg mx-auto transform transition duration-500 hover:scale-105">
             <!-- Usando a imagem do produto trimagnesio -->
-            <img src="/trimagnesio-1.png" alt="Trimagnesio + Curcuma Premium" class="w-full h-auto drop-shadow-2xl relative z-20" />
+            <NuxtImg src="/trimagnesio-1.png" alt="Trimagnesio + Curcuma Premium" class="w-full h-auto drop-shadow-2xl relative z-20" fetchpriority="high" format="webp" />
             <div class="absolute inset-0 bg-amber-500/20 blur-3xl rounded-full z-10"></div>
           </div>
 
@@ -109,7 +109,7 @@ const product = PRODUCTS.find(p => p.id === 'trimagnesio-curcuma') || PRODUCTS[1
               <p class="text-amber-700 font-semibold mb-6">({{ plan.days }}) - {{ plan.boxes }}</p>
               
               <div class="h-40 flex items-center justify-center mb-6">
-                <img :src="plan.img" class="h-full object-contain drop-shadow-lg" />
+                <NuxtImg :src="plan.img" class="h-full object-contain drop-shadow-lg" loading="lazy" format="webp" />
               </div>
 
               <div class="mb-8">
@@ -132,7 +132,7 @@ const product = PRODUCTS.find(p => p.id === 'trimagnesio-curcuma') || PRODUCTS[1
             <div class="w-full md:w-1/2 flex justify-center">
                 <div class="relative w-full max-w-sm mx-auto transform transition duration-500 hover:scale-[1.02]">
                     <div class="absolute inset-0 bg-amber-600/5 blur-3xl rounded-full z-0"></div>
-                    <img src="/trimagnesio-1.png" alt="Produto Softgel Galileo Health" class="w-full h-auto drop-shadow-2xl relative z-10 object-contain" />
+                    <NuxtImg src="/trimagnesio-1.png" alt="Produto Softgel Galileo Health" class="w-full h-auto drop-shadow-2xl relative z-10 object-contain" loading="lazy" format="webp" />
                 </div>
             </div>
             <div class="w-full md:w-1/2 text-center md:text-left">

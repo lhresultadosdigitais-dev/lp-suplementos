@@ -63,7 +63,7 @@ const displayProducts = PRODUCTS.map(p => ({
 
           <!-- Image Container -->
           <div class="relative h-48 w-full flex items-center justify-center mb-8 transform transition-transform duration-700 group-hover:scale-110">
-             <img :src="p.image" :alt="p.name" class="h-full object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.5)]" />
+             <NuxtImg :src="p.image" :alt="p.name" class="h-full object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.5)]" loading="lazy" format="webp" />
           </div>
 
           <!-- Info -->
