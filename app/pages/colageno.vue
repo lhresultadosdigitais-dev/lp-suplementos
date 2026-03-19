@@ -96,8 +96,8 @@ const product = PRODUCTS.find(p => p.id === 'colageno-tipo-ii') || PRODUCTS[1]
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center max-w-5xl mx-auto">
           <div v-for="(plan, i) in [
             { name: 'Essencial', days: '60 Dias', boxes: '1 Caixa', price: '107,80', old: '119,80', img: '/colageno-1.png', hot: false },
-            { name: 'Recomendado', days: '180 Dias', boxes: '3 Caixas', price: '289,00', old: '359,40', img: '/colageno-3-new.png', hot: true },
-            { name: 'Máximo Conforto', days: '300 Dias', boxes: '5 Caixas', price: '447,00', old: '599,00', img: '/colageno-5-white.png', hot: false }
+            { name: 'Recomendado', days: '180 Dias', boxes: '3 Caixas', price: '289,00', old: '359,40', img: '/colageno-3.png', hot: true },
+            { name: 'Máximo Conforto', days: '300 Dias', boxes: '5 Caixas', price: '447,00', old: '599,00', img: '/colageno-5.png', hot: false }
           ]" :key="i" 
           :class="['bg-white rounded-3xl p-8 border text-center flex flex-col h-full justify-between transition-all duration-500', 
                    plan.hot ? 'border-2 border-blue-600 shadow-2xl md:scale-110 z-10' : 'border-slate-200 shadow-sm']">
